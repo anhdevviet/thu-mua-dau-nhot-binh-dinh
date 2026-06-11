@@ -1,0 +1,117 @@
+{
+  "businessInfo": {
+    "name": "Thu Mua Dầu Nhớt",
+    "slogan": "Tại Quy Nhơn – Bình Định | Thu mua tận nơi",
+    "foundedYear": 2015,
+    "yearsOfExperience": "8+",
+    "totalCustomers": "500+",
+    "location": {
+      "city": "Quy Nhơn",
+      "province": "Bình Định",
+      "country": "Việt Nam"
+    }
+  },
+  "contact": {
+    "phone": "0123456789",
+    "phoneFormatted": "0123 456 789",
+    "zalo": "https://zalo.me/0123456789",
+    "facebook": "https://www.facebook.com/pu.ong.33",
+    "email": "contact@thumulaudaunhot.vn"
+  },
+  "seoKeywords": [
+    "thu mua dầu nhớt Bình Định",
+    "thu mua dầu nhớt Quy Nhơn",
+    "thu mua dầu nhớt tận nơi",
+    "thu mua dầu nhớt thải",
+    "dầu nhớt xe máy",
+    "dầu nhớt ô tô"
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "Dầu Nhớt Xe Máy",
+      "icon": "🏍️",
+      "description": "Thu mua dầu nhớt thải từ xe máy, xe số, xe tay ga. Giá cao, số lượng lớn nhỏ đều nhận.",
+      "price": "Từ 5.000đ/lít"
+    },
+    {
+      "id": 2,
+      "name": "Dầu Nhớt Ô Tô",
+      "icon": "🚗",
+      "description": "Thu mua dầu nhớt động cơ ô tô, dầu hộp số, dầu phanh từ các garage, trung tâm bảo dưỡng.",
+      "price": "Từ 7.000đ/lít"
+    },
+    {
+      "id": 3,
+      "name": "Số Lượng Lớn",
+      "icon": "🏭",
+      "description": "Chuyên thu mua dầu nhớt công nghiệp, từ các xí nghiệp, xưởng cơ khí số lượng lớn.",
+      "price": "Liên hệ báo giá"
+    }
+  ],
+  "process": [
+    {
+      "step": 1,
+      "title": "Liên Hệ",
+      "description": "Gọi điện hoặc nhắn Zalo cho chúng tôi"
+    },
+    {
+      "step": 2,
+      "title": "Báo Giá",
+      "description": "Nhận báo giá minh bạch và cạnh tranh"
+    },
+    {
+      "step": 3,
+      "title": "Thu Mua Tận Nơi",
+      "description": "Đội ngũ đến tận nơi thu mua"
+    },
+    {
+      "step": 4,
+      "title": "Thanh Toán",
+      "description": "Thanh toán ngay khi nhận hàng"
+    }
+  ],
+  "benefits": [
+    {
+      "icon": "💰",
+      "title": "Giá Cao Nhất",
+      "description": "Cam kết mua với giá cao nhất thị trường"
+    },
+    {
+      "icon": "⚡",
+      "title": "Nhanh Chóng",
+      "description": "Phản hồi trong 30 phút, thu mua trong ngày"
+    },
+    {
+      "icon": "✅",
+      "title": "Uy Tín",
+      "description": "8+ năm kinh nghiệm, 500+ khách hàng tin tưởng"
+    },
+    {
+      "icon": "🚚",
+      "title": "Tận Nơi",
+      "description": "Thu mua tận nơi trên toàn Quy Nhơn - Bình Định"
+    }
+  ],
+  "design": {
+    "colors": {
+      "primary": "#facc15",
+      "background": "#000000",
+      "text": "#ffffff",
+      "secondary": "#666666"
+    },
+    "fonts": {
+      "display": "Bebas Neue",
+      "mono": "DM Mono",
+      "body": "Inter"
+    }
+  },
+  "notes": [
+    "Update all phone numbers in index.html",
+    "Replace social media links with actual URLs",
+    "Add your business images to /images folder",
+    "Update Google Maps embed with your location",
+    "Customize pricing based on your actual rates",
+    "Add Google Analytics tracking code if needed"
+  ]
+}
